@@ -1,7 +1,9 @@
 # UK Banking Sector Financial & Capital Adequacy Analysis (FY2023–FY2025)
 
 ![Summary Dashboard Preview](dashboard-preview.png)
+
 **[Download the Full Excel Model (`UK Banking Sector Analysis 2026.xlsx`)](https://github.com/YesKingDev/uk-banking-sector-analysis/raw/main/UK%20Banking%20Sector%20Analysis%202026.xlsx)**
+
 A dynamic Excel comparative model evaluating profitability, capital resilience, liquidity buffers, and Bank Rate sensitivity across the UK's three largest domestic-focused banking groups: **Barclays PLC**, **NatWest Group plc**, and **Lloyds Banking Group plc**.
 
 ## Key Metrics Evaluated
