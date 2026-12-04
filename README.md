@@ -27,4 +27,4 @@ A dynamic Excel comparative model evaluating profitability, capital resilience, 
 3. Review the **BoE Base Rate Sensitivity Table** to compare illustrative Net Interest Income movements across `-50 bps`, `-25 bps`, `0 bps` (Base Case), and `+25 bps` scenarios alongside the underlying `Barclays`, `NatWest`, and `Lloyds` data tabs.
 
 ## Disclaimer
-This workbook is an independent financial analysis project built for educational and analytical demonstration purposes using data from each institution's published FY2023–FY2025 Annual Reports and Accounts. It does not constitute investment, legal, or regulatory advice, nor an official assessment by the Bank of England.
+This workbook is an independent financial analysis project built for educational and analytical demonstration purposes using data from each institution's published FY2023–FY2025 Annual Reports and Accounts. It does not constitute investment, legal, or regulatory advice, nor an official assessment by any Banking Group or Legal Entity.
